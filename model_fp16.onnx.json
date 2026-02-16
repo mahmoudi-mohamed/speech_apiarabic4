@@ -17,5 +17,6 @@
     "length_scale": 1,
     "noise_w": 0.8
   },
+  "num_symbols": 256,
   "phoneme_type": "espeak"
 }
