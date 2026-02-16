@@ -18,5 +18,6 @@
     "noise_w": 0.8
   },
   "num_symbols": 256,
+  "num_speakers": 1,
   "phoneme_type": "espeak"
 }
